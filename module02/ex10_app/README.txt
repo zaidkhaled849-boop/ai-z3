@@ -8,4 +8,4 @@ The progress bar shows the percentage of ticked tasks.
 Your tasks stay saved when you close and reopen the page in the same browser.
 
 WHAT I HAD TO ASK THE AI TO FIX
-- [write this after testing]
+- [ No code changes were needed. At first the app did not work for me, and I asked the AI how to open it.]
