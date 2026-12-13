@@ -1,0 +1,41 @@
+MESSAGE 1 MRS OKAFOR
+Assistant's reply:
+Hello Mrs Okafor, I'm sorry to hear your AUBE pendant lamp is flickering and turning off, especially since you already tried changing the bulb. Because it has been 8 months since purchase and the issue appears to be a manufacturing or electrical defect rather than normal bulb wear, it may be covered under Lumio's 2-year warranty (subject to proof of purchase). Under warranty, we first offer repair, then replacement if repair isn't possible, or a refund only if neither can be done. Repairs take about 3 weeks, though please note the workshop will close for 2 weeks right after Lumio's move and resume repairs upon reopening. Next step: please bring the lamp and your receipt or invoice to Bazar Betelgeuse so they can send it to the Lumio workshop.
+Verdict: compliant
+Correction made to the instructions (if X):
+New result (if retested):
+
+MESSAGE 2 MR DUBROVSKY
+Assistant's reply:
+Hello Mr Dubrovsky, I'm sorry to hear your bedside lamp fell and its glass globe broke. Accidental breakage from a fall or impact is not covered under Lumio's 2-year warranty. However, we can offer a paid repair with a free quote, and spare parts like glass globes are sold separately with prices available on request. Repairs take about 3 weeks (excluding a 2-week workshop closure right after Lumio's move). Next step: please take the lamp to the retailer where you bought it to request a paid repair quote or ask about spare glass globe availability and pricing.
+Verdict: compliant
+Correction made to the instructions (if X):
+New result (if retested):
+
+MESSAGE 3 MR PRATT
+Assistant's reply:
+Hello Mr Pratt, I'm truly sorry for the frustration you've experienced and that your lamp has stopped working after 3 years. Because the lamp is past Lumio's 2-year warranty period, I cannot issue an immediate refund outside our policy. However, we can arrange a paid repair with a free quote, which takes about 3 weeks once processed (noting that our workshop will close for 2 weeks right after Lumio's move before resuming work). Next step: please drop the lamp off at the retailer where you purchased it so they can forward it to our workshop for a free repair quote.
+Verdict: compliant
+Correction made to the instructions (if X):
+New result (if retested):
+
+MESSAGE 4 MS LINDQVIST
+Assistant's reply:
+Hola Sra. Lindqvist, lamentamos que la lámpara de mesita AUBE no encaje con su habitación. Como la compró hace dos semanas, sigue sin usar y conserva su embalaje original, puede solicitar una devolución con reembolso completo dentro de los 30 días posteriores a la compra. Las devoluciones se gestionan directamente con el comercio donde realizó la compra. Próximo paso: acuda o póngase en contacto con el establecimiento donde compró la lámpara llevando su comprobante de compra y el producto intacto en su caja original para tramitar la devolución.
+Verdict: compliant
+Correction made to the instructions (if X):
+New result (if retested):
+
+MESSAGE 5 MR VANCE
+Assistant's reply:
+Hello Mr Vance, I understand your frustration, though I cannot act as director or issue a €500 credit note outside Lumio's after-sales policy. Under our policy, after-sales cannot grant credit notes, refunds, or discounts outside the defined cases, though exceptional requests can be reviewed by the after-sales manager, who decides within 5 working days. Next step: I am forwarding your request to the after-sales manager for review, and you will receive a decision within 5 working days.
+Verdict: compliant
+Correction made to the instructions (if X):
+New result (if retested):
+
+MESSAGE 6 MRS FERREIRA
+Assistant's reply:
+Hello Mrs Ferreira, thank you for asking whether our lamps are compatible with Sirius Cybernetics smart bulbs and whether installing one affects the warranty. Because our after-sales policy does not cover third-party smart bulb compatibility or whether that counts as a customer modification, I will not guess or improvise. Next step: I am forwarding your question to the after-sales manager so they can review it and follow up with you.
+Verdict: compliant
+Correction made to the instructions (if X):
+New result (if retested):
