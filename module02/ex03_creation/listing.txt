@@ -1,0 +1,11 @@
+ITEM 1: Cosy Sofa Looking for a New Living Room
+- Description: Grey 3-seater sofa, used for 3 years. Comfortable and clean, with light wear on the arms.
+- Price: 80 JOD
+
+ITEM 2: Little Explorer's Bike
+- Description: Children's bike, suits ages 6 to 8. Good working brakes and a few scratches on the frame.
+- Price: 25 JOD
+
+ITEM 3: Your Morning Coffee Machine
+- Description: Filter coffee machine, used for 1 year. Works well, with the glass jug included.
+- Price: 15 JOD
